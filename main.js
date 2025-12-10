@@ -18,7 +18,7 @@ class Ui {
 class Vars {
   constructor() {
     this.userMessage = "";
-    this.API_KEY = "AIzaSyCLWvoWUw4l1TXmQfHshOeuWfzstJFqke0"; //AIzaSyDtJP2X4pQa_kaB0a9-DBRUjNLwRGkOtLk,AIzaSyBGV8sxRXVa_J32pDyHOsraS2WZwUJ8Y38,AIzaSyCLWvoWUw4l1TXmQfHshOeuWfzstJFqke0,AIzaSyASpdAC0uLA9a4d0hnX1MxEOZwVvOtFWlw
+    this.API_KEY = "AIzaSyBGV8sxRXVa_J32pDyHOsraS2WZwUJ8Y38"; //AIzaSyDtJP2X4pQa_kaB0a9-DBRUjNLwRGkOtLk,AIzaSyBGV8sxRXVa_J32pDyHOsraS2WZwUJ8Y38,AIzaSyCLWvoWUw4l1TXmQfHshOeuWfzstJFqke0,AIzaSyASpdAC0uLA9a4d0hnX1MxEOZwVvOtFWlw
     this.API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-robotics-er-1.5-preview:generateContent?key=${this.API_KEY}`;
     this.chatHistory = [];
     this.userData = { message: "", file: {} };
