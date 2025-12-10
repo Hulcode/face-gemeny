@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <link rel="stylesheet" href="css/Normalization.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+
+    <link rel="stylesheet" href="css/main.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Gemini Chatbot</title>
+  </head>
+  <body>
+    <div class="container">
+      <header class="app-header">
+        <h1 class="heading font-bold">Hello, there</h1>
+        <h2 class="sub-heading font-bold">How can I help you?</h2>
+      </header>
+      <ul class="suggestions">
+        <li class="suggestion-item">
+          <p class="text">
+            Design a home office setup for remote work under $500.
+          </p>
+          <span><i class="fa-solid fa-pen"></i></span>
+        </li>
+        <li class="suggestion-item">
+          <p class="text">
+            How can I Level up my web development exportise in 2025?
+          </p>
+          <span><i class="fa-solid fa-lightbulb"></i></span>
+        </li>
+        <li class="suggestion-item">
+          <p class="text">
+            Suggest some useful tools for debugging JaveScript code.
+          </p>
+          <span><i class="fa-regular fa-compass"></i></span>
+        </li>
+        <li class="suggestion-item">
+          <p class="text">
+            Create a React JS component for the simple todo list app.
+          </p>
+          <span><i class="fa-solid fa-code"></i></span>
+        </li>
+      </ul>
+      <div class="chats-container">
+        <!-- <div class="message bot-message">
+          <img src="image/gemini-chatbot-logo.svg" class="avatar" />
+          <p class="message-text">
+            Lorem ipsum dolor sit amet cipsum dolor sit amet ipsum dolor sit
+            amet ipsum dolor sit amet ipsum dolor sit amet Lorem ipsum dolor sit
+            amet cipsum dolor sit amet ipsum dolor sit amet ipsum dolor sit amet
+            ipsum dolor sit amet
+          </p>
+        </div> -->
+      </div>
+      <div class="prompt-container">
+        <div class="prompt-wrapper">
+          <form action="#" class="prompt-form">
+            <input
+              type="text"
+              placeholder="Ask Gemini"
+              class="prompt-input p-1"
+              required
+            />
+            <div class="prompt-actions">
+              <div class="file-upload-wrapper">
+                <img src="#" alt="" class="file-preview" />
+                <input
+                  type="file"
+                  accept="image/* , .pdf, .txt, .csv"
+                  id="file-input"
+                  hidden
+                />
+                <button id="add-file-btn" type="button" class="attack_file">
+                  <i class="fa-solid fa-paperclip"></i>
+                </button>
+                <button type="button" class="file-icon">
+                  <i class="fa-regular fa-file"></i>
+                </button>
+                <button id="cancel-file-btn" type="button" class="close">
+                  <i class="fa-solid fa-ban"></i>
+                </button>
+              </div>
+              <button id="stop-response-btn" type="button" class="stop_circle">
+                <i class="fa-solid fa-circle-stop"></i>
+              </button>
+              <button id="send-prompt-btn" type="submit" class="arrow_upward">
+                <i class="fa-solid fa-arrow-up"></i>
+              </button>
+            </div>
+          </form>
+          <button id="theme-toggle-btn" class="light_mode">
+            <i class="fa-solid fa-sun"></i>
+          </button>
+          <button id="delete-chats-btn" class="delete">
+            <i class="fa-solid fa-trash"></i>
+          </button>
+        </div>
+        <p class="disclaimer-text">
+          Gemini can make mistakes, so double-cleck it .
+        </p>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
